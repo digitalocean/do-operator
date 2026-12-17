@@ -1,6 +1,6 @@
 module github.com/digitalocean/do-operator
 
-go 1.27.3
+go 1.27.5
 
 // older version of mergo is required by k8s.io/client-go
 // replace github.com/imdario/mergo => github.com/imdario/mergo v0.3.6
@@ -12,11 +12,11 @@ require (
 	github.com/onsi/ginkgo v1.16.5
 	github.com/onsi/gomega v1.39.0
 	golang.org/x/oauth2 v0.38.0
-	k8s.io/api v0.37.2
-	k8s.io/apimachinery v0.37.2
-	k8s.io/client-go v0.37.2
+	k8s.io/api v0.37.4
+	k8s.io/apimachinery v0.37.4
+	k8s.io/client-go v0.37.4
 	k8s.io/utils v0.0.0-20261023123148-ca04ba58ecab
-	sigs.k8s.io/controller-runtime v0.25.2
+	sigs.k8s.io/controller-runtime v0.25.3
 )
 
 require (
